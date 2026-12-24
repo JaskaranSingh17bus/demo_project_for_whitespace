@@ -1,7 +1,6 @@
 streamlit
 pandas
 python-dotenv
+langchain-core
+langchain-google-genai
 pydantic
-sqlite3
-numpy
-seaborn 
