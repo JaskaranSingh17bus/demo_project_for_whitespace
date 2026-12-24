@@ -1,0 +1,7 @@
+streamlit
+pandas
+python-dotenv
+pydantic
+sqlite3
+numpy
+seaborn 
